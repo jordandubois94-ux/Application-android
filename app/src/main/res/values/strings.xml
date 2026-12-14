@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">azur-vacation</string>
+
+    <!-- Page 1 : Écran principal (MainActivity) -->
+    <string name="liste_de_lieux_a_visiter">Écran principal — Lieux à visiter</string>
+    <string name="dernier_pays_consulte_memorise">Dernier pays consulté : %1$s</string>
+    <string name="aucun_pays_consulte">Aucun pays consulté récemment</string>
+    <string name="btn_ouvrir_ajout">+ Ajouter un lieu</string>
+
+    <!-- Page 2 : Écran d'ajout (AjoutLieuActivity) -->
+    <string name="ajouter_un_lieu">Ajouter un lieu</string>
+    <string name="hint_nom_lieu">Nom du lieu (ex. Tour Eiffel)</string>
+    <string name="hint_pays">Pays (ex. France)</string>
+    <string name="hint_ville">Ville (ex. Paris)</string>
+    <string name="hint_description">Description du lieu</string>
+    <string name="hint_note">Note personnelle</string>
+    <string name="btn_valider_lieu">Enregistrer le lieu</string>
+    <string name="erreur_champs_vides">Veuillez remplir le nom, le pays et la ville</string>
+    <string name="confirmation_lieu_ajoute">Lieu ajouté avec succès !</string>
+
+    <!-- Page 3 : Écran de détail (DetailActivity) -->
+    <string name="detail_du_lieu">Détail du lieu</string>
+    <string name="description_image_lieu">Photo du lieu à visiter</string>
+    <string name="format_localisation">%1$s, %2$s</string>
+    <string name="label_description">Description :</string>
+    <string name="label_note">Note personnelle :</string>
+</resources>
